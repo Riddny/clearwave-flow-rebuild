@@ -1,0 +1,15 @@
+{
+  "scope": "flow",
+  "today": { "text": "every install sees Speaker Cleaner, the welcome, the tones screen, then the same ВЫБЕРИТЕ ТАРИФ paywall", "source": "audit_frames" },
+  "prices": { "weekly": "₪34.90", "six_month": "₪99.90", "trial": "3 days", "source": "Clear Wave iOS paywall, Israeli App Store; US listing: $9.99 weekly, $29.99 for 6 months" },
+  "asks": [],
+  "paywall": { "headline": "Choose your plan", "uses_answers": false },
+  "rebuild": "one question after the welcome (water, muffled or dusty, test and measure) names the paywall: GET THE WATER OUT, BRING BACK CLEAR SOUND or TEST WITHOUT LIMITS",
+  "ideas": [
+    { "n": 1, "title": "Ask what’s wrong, then name it on the paywall", "screen": "Paywall", "outcome": "CR +15–20%" },
+    { "n": 2, "title": "Let the wait read their answer back", "screen": "Loader", "outcome": "CR +10–15%" },
+    { "n": 3, "title": "Put your rating next to the price", "screen": "Paywall", "outcome": "CR +10–15%" },
+    { "n": 4, "title": "Say what six months saves", "screen": "Paywall", "outcome": "ARPU +10–15%" },
+    { "n": 5, "title": "Name the three free days on the button", "screen": "Paywall", "outcome": "CR +3–8%" }
+  ]
+}
